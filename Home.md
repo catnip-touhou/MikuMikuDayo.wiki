@@ -1,5 +1,5 @@
 Welcome to the MikuMikuDayo wiki!
 
-![](https://github.com/user-attachments/assets/2fb3e971-33d5-4870-8e7c-81f51a81858a)
+![1](https://github.com/user-attachments/assets/27c52ab9-57f3-49f3-8b87-21da726f8ef3)
 
 準備中...
